@@ -8,6 +8,10 @@
 8. Permitir a inserção de competências sem certificação.
 9. Otimizar a aplicação.
 
+TODOs futuras (não serão implementadas junto com as TODOs da seção anterior!):
+
+1. Implementar a opção "Esqueceu sua senha? Clique aqui!". Obs.: Requer acesso à internet!
+
 TODO do professor!
 1. A entidade "Competências" deveria ter um auto-relacionamento! (Conhecimento Pai - Conhecimento Filho!)
 2. Como ver todas as competências de um mesmo nível de modo fácil e prático?
