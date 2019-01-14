@@ -27,3 +27,6 @@ TODO da professora Sandra Tanaka (Disciplina: LESW, FatecSP)!
 4. As datas aparecem com dois formatos na tela de listagem de certificações! Era esperado somente um, segundo a Teoria da Usabilidade! Padronizar para somente um único formato!
 5. Fazer um funcionário mostrar via mensagem que algum nível da árvore é inadequado, para alguém do perfil operacional;
 6. O botão de custódia de imagem de certificações deve aparecer enquanto não houver imagem carregada, e desaparecer quando houver uma imagem carregada, devendo aparecer então outro botão para exibir esta imagem carregada, e outo botão para excluí-la.
+
+TODO do colega Daniel C Poon (Disciplina: LESW, FatecSP)!
+1. Permitir o cadastro de usuários com perfis RH e Manager.
