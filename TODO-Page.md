@@ -33,6 +33,5 @@ TODO do colega Daniel C Poon (Disciplina: LESW, FatecSP)!
 
 Minhas TODO's após a disciplina: LESW, FatecSP!
 
-1. Ao inserir uma nova competência diretamente na árvore, sem certificado, deveria aparecer o nome do funcionário na seção de Acompanhamento do RH, após selecionar esta competência.
+1. [BUG] Ao inserir uma nova competência diretamente na árvore, sem certificado, deveria aparecer o nome do funcionário na seção de Acompanhamento do RH, após selecionar esta competência.
 Obs.: Equivale ao caso de adição de competências sem certificação correspondente!
-Categoria: Bug!
