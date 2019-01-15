@@ -17,7 +17,7 @@ TODO do professor Shigueo (Disciplina: IHC, FatecSP)!
 2. Como ver todas as competências de um mesmo nível de modo fácil e prático?    Feito!
 3. Faltou arrumar o modelo conceitual para colocar um conhecimento em qualquer posição da árvore!
 \-> Como saber em qual nível da árvore colocar o conhecimento?    Feito!
-4. Existem competências que não precisam de certificações (como churrascaria, por exemplo!)! Mas, o nosso app exige uma certificação para cada competência! Fazer de modo que a certificação não seja obrigatória!
+4. Existem competências que não precisam de certificações (como churrascaria, por exemplo!)! Mas, o nosso app exige uma certificação para cada competência! Fazer de modo que a certificação não seja obrigatória!    Feito, mas com Bug!
 5. Cadê os atributos de cada entidade, no documento?
 
 TODO da professora Sandra Tanaka (Disciplina: LESW, FatecSP)!
@@ -30,3 +30,9 @@ TODO da professora Sandra Tanaka (Disciplina: LESW, FatecSP)!
 
 TODO do colega Daniel C Poon (Disciplina: LESW, FatecSP)!
 1. Permitir o cadastro de usuários com perfis RH e Manager.
+
+Minhas TODO's após a disciplina: LESW, FatecSP!
+
+1. Ao inserir uma nova competência diretamente na árvore, sem certificado, deveria aparecer o nome do funcionário na seção de Acompanhamento do RH, após selecionar esta competência.
+Obs.: Equivale ao caso de adição de competências sem certificação correspondente!
+Categoria: Bug!
